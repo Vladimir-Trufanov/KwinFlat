@@ -50,7 +50,7 @@ function TraceState()
       {
         messa=Fresh;
         // Выводим отметку в консоль, что трассировка работает
-        console.log('*'); 
+        console.log('.'); 
 
         //console.log(iTrace); 
         //console.log(messa);
