@@ -93,6 +93,7 @@ function _CreateTables($pdo)
          [ 106,'Esp32-C3 Super Mini'],
          [ 107,'Piranha Pro Mini'],
          [ 108,'NodeMCU-32S'],
+         [ 109,'Блок датчиков'],
       ];
       $statement = $pdo->prepare("INSERT INTO [ControllersType] ".
          "([tidctrl],[typectrl]) VALUES ".
@@ -118,7 +119,8 @@ function _CreateTables($pdo)
          [ 204,105,17,'Виртуальный контроллер'],  
          [ 205,101,14,'Esp32-CAM на дорогу к даче'],         
          [ 206,106,18,'Esp32 от подвала'],  
-         [ 207,107,18,'Piranha Pro Mini в подвале'],  
+         [ 207,107,19,'Piranha Pro Mini в подвале'],  
+         [ 208,109,19,'Блок датчиков в подвале'],  
        ];
       $statement = $pdo->prepare("INSERT INTO [Controllers] ".
          "([idctrl],[tidctrl],[idplace],[namectrl]) VALUES ".

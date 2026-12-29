@@ -21,7 +21,7 @@ KwinFlat
 		-.well-known
 			-pki-validation
 				.well-known\pki-validation\gsdv.txt
-		-Controller
+		+Controller
 			-imgDigits
 				Controller\imgDigits\png0.png
 				Controller\imgDigits\png1.png
@@ -223,7 +223,7 @@ KwinFlat
 			SmartMenus\sm-core-css.css
 			SmartMenus\sm-kwinflat-desktop.css
 			SmartMenus\sm-kwinflat-mobi.css
-		+State
+		-State
 			State\index.php
 			State\num3_DHT11.php
 			State\num5_GPXtrkpt.php
@@ -276,7 +276,7 @@ KwinFlat
 			Update40\Update40landscape.css
 			Update40\Update40led4.js
 			Update40\Update40portrait.css
-		+Vid17b
+		-Vid17b
 			Vid17b\index.php
 		android-chrome-192x192.png
 		Common.php
@@ -294,55 +294,25 @@ KwinFlat
 		j_getLastNumCtrl.php
 		j_getLastStateMess.php
 		KwinFlat.ppr
+		kwinflat-log.txt
 		manifest.json
 		Meet40.html
 		pdf_viewer.php
+		server.log
 		web.config
 [Open project files]
 0=State\State.js
-1=State\num3_DHT11.php
-2=State\num5_GPXtrkpt.php
-3=State\index.php
-4=Update40\Update.php
-5=Update40\Update40BODY.php
-6=Update40\Update40HEAD.php
-7=Update40\Update40led4.js
-8=Update40\Update40.js
-9=Update40\j_SelState.php
-10=Vid17b\index.php
+1=Controller\Controller.php
+2=Controller\Controller.js
 [Selected Project Files]
 Main=
-Selected=Update40\Update40HEAD.php
+Selected=Controller\Controller.php
 [State\State.js]
 TopLine=33
 Caret=23,53
-[State\num3_DHT11.php]
-TopLine=1
-Caret=72,2
-[State\num5_GPXtrkpt.php]
-TopLine=8
-Caret=1,1
-[State\index.php]
-TopLine=12
-Caret=1,1
-[Update40\Update.php]
-TopLine=26
-Caret=30,28
-[Update40\Update40BODY.php]
-TopLine=9
-Caret=4,29
-[Update40\Update40HEAD.php]
-TopLine=25
-Caret=1,1
-[Update40\Update40led4.js]
-TopLine=19
-Caret=1,1
-[Update40\Update40.js]
-TopLine=237
-Caret=1,1
-[Update40\j_SelState.php]
-TopLine=30
-Caret=1,1
-[Vid17b\index.php]
-TopLine=2
-Caret=1,1
+[Controller\Controller.php]
+TopLine=47
+Caret=31,36
+[Controller\Controller.js]
+TopLine=157
+Caret=33,169

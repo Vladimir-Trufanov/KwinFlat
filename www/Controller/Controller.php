@@ -43,7 +43,7 @@ require_once 'TrackTest.php';
          <li>Избранное...</li>
          <li>Заголовки...</li>
          <li>Изображения...</li>
-         <li>Другое...</li>
+         <li>Друг    -----ое...</li>
       </ul>
       <!-- 
 	    <img src="Images/Home.png" style="float:right" height="150" alt="robot">
