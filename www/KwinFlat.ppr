@@ -73,6 +73,7 @@ KwinFlat
 				Controller\imgMulti\run9.png
 			Controller\Controller.js
 			Controller\Controller.php
+			Controller\counts.txt
 			Controller\multipartDigits.php
 			Controller\TrackTest.php
 		-favicon260x260
@@ -301,18 +302,18 @@ KwinFlat
 		server.log
 		web.config
 [Open project files]
-0=State\State.js
-1=Controller\Controller.php
-2=Controller\Controller.js
+0=Controller\Controller.php
+1=Controller\Controller.js
+2=Update40\Update40HEAD.php
 [Selected Project Files]
 Main=
-Selected=Controller\Controller.php
-[State\State.js]
-TopLine=33
-Caret=23,53
+Selected=Controller\Controller.js
 [Controller\Controller.php]
-TopLine=47
-Caret=31,36
+TopLine=27
+Caret=1,7
 [Controller\Controller.js]
-TopLine=157
-Caret=33,169
+TopLine=322
+Caret=1,344
+[Update40\Update40HEAD.php]
+TopLine=11
+Caret=31,32
