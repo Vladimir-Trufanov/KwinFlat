@@ -15,9 +15,9 @@ var intervalSrc;            // id функции управления часто
 var intervalGpx;            // id функции передачи координаты туристических точек
 var tGpx=performance.now(); // таймер фактических интервалов передачи координат туристических точек
 
-var intervalVid17;          // id функции передачи показаний датчиков и контроллеров из подвала жилого дома
-var CtrlVid17=false;        // запрет/разрешение генерации показаний
-var jsonVid17=' ';          // сгенерированное сообщение
+//var intervalVid17;          // id функции передачи показаний датчиков и контроллеров из подвала жилого дома
+//var CtrlVid17=false;        // запрет/разрешение генерации показаний
+//var jsonVid17=' ';          // сгенерированное сообщение
 
 $(document).ready(function() 
 {
@@ -171,6 +171,7 @@ function TestGpx()
     if (Ctrlwpt) 
     {
       nCycle++;
+      /*
       // Для "шума" добавляем каждое третье сообщение о DHT11 из 20
       let remainder = nCycle % 20;
       if (remainder==3)
@@ -178,9 +179,10 @@ function TestGpx()
         let humi=46; let tempC=248;
         SendRequestState(urlHome+'/State/?cycle='+nCycle+'&num=3&ctrl=204&sjson={"dht11":{"humi":'+humi+',"tempC":'+tempC+'}}');
       }
-      // Все остальные интерваля генерируем и отправляем тоску отрезка полилинии
-      else
-      {
+      */
+      // Все остальные интерваля генерируем и отправляем точку отрезка полилинии
+      //else
+      //{
         itrk++;
         // Переносим координаты текущей точки в предыдущую
         latold=latcur;
@@ -199,7 +201,7 @@ function TestGpx()
         // SendRequestState(urlHome+'/State/?cycle='+nCycle+'&num1=5&ctrl=204&sjson={"trkpt":{"lat":'+nLat+',"lon":'+nLon+',"color":"'+ccolor+'"}}');
         // SendRequestState(urlHome+'/State/?cycle='+nCycle+'&num=5&ctrl1=204&sjson={"trkpt":{"lat":'+nLat+',"lon":'+nLon+',"color":"'+ccolor+'"}}');
         // SendRequestState(urlHome+'/State/?cycle='+nCycle+'&num=5&ctrl=204&sjson1={"trkpt":{"lat":'+nLat+',"lon":'+nLon+',"color":"'+ccolor+'"}}');
-      }
+      //}
     }
   }
   ,1000)
@@ -320,31 +322,6 @@ function GenTrkpt(itrk)
       latcur=latcur-latVitoc;
     }
   }
-}
-// ****************************************************************************
-// *                              TestVid17                                   *
-// ****************************************************************************
-var humi=46; var tempC=248;
-function TestVid17()
-{ 
-  console.log("TestVid17"); 
-  // Отключаем интервальную функцию передачи показаний из подвала 
-  clearInterval(intervalVid17);
-  // Разрешаем передачу 
-  CtrlVid17=true; 
-  // Запускаем передачу
-  intervalVid17=setInterval(function() 
-  {
-    // Если разрешено, отрабатываем генерацию точки
-    if (CtrlVid17) 
-    {
-      jsonVid17='Ещё один текст='+humi+',"tempC":'+tempC+'}}';
-      document.getElementById('jsonVid17').textContent = jsonVid17;
-      console.log(jsonVid17); 
-      humi++;
-    }
-  }
-  ,7000)
 }
 // ****************************************************************************
 // *           Подать изображение от виртуального контроллера                 *

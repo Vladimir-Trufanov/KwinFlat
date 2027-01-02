@@ -29,7 +29,9 @@ else
   echo '<link href="Update40/Update40landscape.css" rel="stylesheet">';
 }
 echo '<link href="Update40/intrv.css" rel="stylesheet">';
+// Загружаем скрипты виртуального контроллера
 echo '<script src="Controller/Controller.js"></script>';
+echo '<script src="Controller/TestVid17.js"></script>';
 echo '<link href="Update40/FlipOnHover/FlipOnHover.css" rel="stylesheet">';
 // Разворачиваем смартменю
 echo '<script> MakeSmartMenu(); </script>';

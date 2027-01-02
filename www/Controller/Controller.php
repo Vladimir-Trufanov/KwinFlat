@@ -50,7 +50,7 @@ require_once 'TrackTest.php';
          <li>{"tsoc":{"tempC":472}}            // температура чипа контроллера NodeMCU-32S</li>
       </ul>
       <br>
-      <button onclick="TestVid17()"><h2>Передавать показания из подвала дома</h2></button><br>
+      <button onclick="TestVid17()"><h2>Передавать показания из подвала дома с интервалом 7 сек</h2></button><br>
       <div id="jsonVid17">...</div>
    </div>
    <!-- Панель 3 -->

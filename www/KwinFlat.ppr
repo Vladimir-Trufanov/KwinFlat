@@ -75,6 +75,7 @@ KwinFlat
 			Controller\Controller.php
 			Controller\counts.txt
 			Controller\multipartDigits.php
+			Controller\TestVid17.js
 			Controller\TrackTest.php
 		-favicon260x260
 			favicon260x260\android-chrome-192x192.png
@@ -224,7 +225,7 @@ KwinFlat
 			SmartMenus\sm-core-css.css
 			SmartMenus\sm-kwinflat-desktop.css
 			SmartMenus\sm-kwinflat-mobi.css
-		-State
+		+State
 			State\index.php
 			State\num3_DHT11.php
 			State\num5_GPXtrkpt.php
@@ -303,17 +304,21 @@ KwinFlat
 		web.config
 [Open project files]
 0=Controller\Controller.php
-1=Controller\Controller.js
+1=Controller\TestVid17.js
 2=Update40\Update40HEAD.php
+3=Controller\Controller.js
 [Selected Project Files]
 Main=
-Selected=Controller\Controller.js
+Selected=Update40\Update40HEAD.php
 [Controller\Controller.php]
-TopLine=27
-Caret=1,7
-[Controller\Controller.js]
-TopLine=322
-Caret=1,344
+TopLine=25
+Caret=96,53
+[Controller\TestVid17.js]
+TopLine=71
+Caret=1,80
 [Update40\Update40HEAD.php]
-TopLine=11
-Caret=31,32
+TopLine=1
+Caret=43,34
+[Controller\Controller.js]
+TopLine=179
+Caret=1,199
